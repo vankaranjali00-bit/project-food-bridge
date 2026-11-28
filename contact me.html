@@ -1,0 +1,273 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Food Bridge - Contact Me</title>
+    <style>
+         * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: Arial, sans-serif;
+        }
+
+        body {
+            background-color: #eef3ef;
+            color: #263238;
+            text-align: left;
+        }
+
+        header {
+            background-color: #1f6e2d;
+            color: white;
+            padding: 15px 35px;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+        }
+
+        .logo-area {
+            display: flex;
+            align-items: center;
+            gap: 14px;
+        }
+
+        .logo-area img {
+            width: 50px;
+            height: 50px;
+            border-radius: 50%;
+            background-color: white;
+            object-fit: cover;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin-left: 0px;
+            font-weight: bold;
+            font-size: 16px;
+
+        }
+
+        nav a:hover {
+            text-decoration: underline;
+        }
+
+        .page-banner {
+            max-width: 1000px;
+            margin: 28px auto 0 auto;
+            padding: 25px 30px;
+            background-color: #2e7d32;
+            color: white;
+            border-radius: 8px;
+        }
+
+        .page-banner h1 {
+            font-size: 28px;
+            margin-bottom: 6px;
+        }
+
+        .page-banner p {
+            font-size: 15px;
+            color: #e8f5e9;
+        }
+
+        .contact-wrapper {
+            max-width: 1000px;
+            margin: 24px auto 40px auto;
+            display: flex;
+            gap: 24px;
+            align-items: flex-start;
+            flex-wrap: wrap;
+        }
+
+        .info-card {
+            flex: 1;
+            min-width: 280px;
+            background-color: white;
+            padding: 25px;
+            border-radius: 8px;
+            box-shadow: 0 2px 6px rgba(0, 0, 0, 0.08);
+            border-top: 4px solid #0277bd;
+        }
+
+        .info-card h2 {
+            color: #01579b;
+            font-size: 20px;
+            margin-bottom: 12px;
+        }
+
+        .info-card p {
+            font-size: 15px;
+            line-height: 1.5;
+            color: #455a64;
+            margin-bottom: 16px;
+        }
+
+        .number-box {
+            background-color: #e1f5fe;
+            padding: 14px;
+            border-radius: 6px;
+            margin-bottom: 16px;
+            border-left: 4px solid #0277bd;
+        }
+
+        .number-box strong {
+            font-size: 18px;
+            color: #01579b;
+        }
+
+        .form-card {
+            flex: 1.6;
+            min-width: 320px;
+            background-color: white;
+            padding: 28px;
+            border-radius: 8px;
+            box-shadow: 0 2px 6px rgba(0, 0, 0, 0.08);
+            border-top: 4px solid #2e7d32;
+        }
+
+        .form-card h2 {
+            color: #1b5e20;
+            font-size: 22px;
+            margin-bottom: 16px;
+        }
+
+        .form-group {
+            margin-bottom: 15px;
+        }
+
+        label {
+            display: block;
+            font-weight: bold;
+            font-size: 14px;
+            margin-bottom: 6px;
+        }
+
+        input, select, textarea {
+            width: 100%;
+            padding: 10px 12px;
+            border: 1px solid #cfd8dc;
+            border-radius: 5px;
+            font-size: 15px;
+        }
+
+        input:focus, select:focus, textarea:focus {
+            outline: none;
+            border-color: #2e7d32;
+        }
+
+        .btn {
+            display: inline-block;
+            background-color: #2e7d32;
+            color: white;
+            padding: 12px 22px;
+            text-decoration: none;
+            border-radius: 5px;
+            border: none;
+            cursor: pointer;
+            font-size: 16px;
+            font-weight: bold;
+        }
+
+        .btn:hover {
+            background-color: #1b5e20;
+        }
+
+        .call-btn {
+            background-color: #edebb7;
+            width: 100%;
+            text-align: center;
+        }
+
+        .call-btn:hover {
+            background-color: #01579b;
+        }
+
+        footer {
+            background-color: #dce5de;
+            color: #37474f;
+            padding: 18px 35px;
+            font-size: 14px;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <div class="logo-area">
+            <img src="WhatsApp Image 2026-11-21 at 1.23.12 PM.jpeg" alt="Food Bridge logo">Food Bridge
+            <h2>Food Bridge</h2>
+        </div>
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="about.html">About Us</a>
+            <a href="contact.html">Contact Me</a>
+        </nav>
+    </header>
+
+    <div class="page-banner">
+        <h1>Contact Me</h1>
+        <p>Donate extra food by calling directly or sending your details via email.</p>
+    </div>
+
+    <div class="contact-wrapper">
+
+        <div class="info-card">
+            <h2>Direct Call</h2>
+            <p>Need fast food pickup? Call us directly using the button below.</p>
+
+            <div class="number-box">
+                <p style="margin-bottom: 4px; font-size: 13px;">Phone Number</p>
+                <strong>+91 8780703279</strong>
+            </div>
+
+            <a href="tel:+91 878070327" class="btn call-btn"> Call Now</a>
+        </div>
+
+        <div class="form-card">
+            <h2>Send Details via Email</h2>
+            <form action="mailto:your-email@gmail.com?subject=Food%20Donation%20-%20Food%20Bridge" method="post" enctype="text/plain">
+
+                <div class="form-group">
+                    <label for="name">Your Name / Organization</label>
+                    <input type="text" id="name" name="Donor_Name" required placeholder="Enter your name">
+                </div>
+
+                <div class="form-group">
+                    <label for="phone">Mobile Number</label>
+                    <input type="tel" id="phone" name="Mobile_Number" required placeholder="Enter mobile number">
+                </div>
+
+                <div class="form-group">
+                    <label for="food_type">Food Type</label>
+                    <select id="food_type" name="Food_Type">
+                        <option value="Pure Veg">Pure Veg</option>
+                        <option value="Non-Veg">Non-Veg</option>
+                        <option value="Both">Both</option>
+                    </select>
+                </div>
+
+                <div class="form-group">
+                    <label for="address">Pickup Address</label>
+                    <input type="text" id="address" name="Pickup_Address" required placeholder="Enter pickup location">
+                </div>
+
+                <div class="form-group">
+                    <label for="details">Food Details (Quantity & Timing)</label>
+                    <textarea id="details" name="Food_Details" rows="4" required placeholder="Example: Fresh food for 25 people"></textarea>
+                </div>
+
+                <button type="submit" class="btn"> Send Email</button>
+            </form>
+        </div>
+
+    </div>
+
+    <footer>
+        <p>&copy; 2026 Food Bridge. All rights reserved.</p>
+    </footer>
+
+</body>
+</html>

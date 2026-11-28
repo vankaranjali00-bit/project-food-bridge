@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Food Bridge - Home</title>
+<style>
+  * { box-sizing: border-box; }
+
+  body {
+    margin: 0;
+    font-family: "Segoe UI", Arial, sans-serif;
+    background: #eef5ee;
+    color: #12301b;
+  }
+
+  .nav {
+    background: #0b2e16;
+    padding: 12px 40px;
+    overflow: hidden;
+  }
+  .nav .logo {
+    float: left;
+    color: #fff;
+    font-size: 24px;
+    font-weight: 700;
+    line-height: 48px;
+  }
+  .nav .logo img {
+    height: 48px;
+    vertical-align: middle;
+    margin-right: 10px;
+    background: #fff;
+    border-radius: 6px;
+    padding: 2px;
+  }
+  .nav ul {
+    float: right;
+    margin: 0;
+    padding: 0;
+    list-style: none;
+  }
+  .nav li { display: inline-block; margin-left: 8px; }
+  .nav a {
+    display: block;
+    padding: 12px 20px;
+    color: #d6efdc;
+    text-decoration: none;
+    font-weight: 600;
+    border-radius: 30px;
+  }
+  .nav a:hover,
+  .nav a.active {
+    background: #f5a623;
+    color: #0b2e16;
+  }
+
+  .hero {
+    min-height: 520px;
+    padding: 70px 20px;
+    text-align: center;
+    background: #0b2e16;
+    background: linear-gradient(135deg, rgba(31,107,53,.88), rgba(7,32,15,.92)),
+                url("images/hero.jpg") center center no-repeat;
+    background-size: cover;
+  }
+
+  .hero-card {
+    max-width: 640px;
+    margin: 0 auto;
+    padding: 48px 40px;
+    border-radius: 18px;
+    background: rgba(255, 255, 255, 0.10);
+    border: 1px solid rgba(255, 255, 255, 0.25);
+    box-shadow: 0 20px 45px rgba(0, 0, 0, 0.35);
+    color: #fff;
+  }
+  .hero-card .small {
+    margin: 0;
+    font-size: 15px;
+    font-weight: 600;
+    letter-spacing: 3px;
+    text-transform: uppercase;
+    color: #9be3ad;
+  }
+  .hero-card h1 {
+    margin: 14px 0 0;
+    font-size: 48px;
+    letter-spacing: -1px;
+  }
+  .hero-card .line {
+    width: 74px;
+    height: 4px;
+    margin: 20px auto;
+    border-radius: 4px;
+    background: #f5a623;
+  }
+  .hero-card p.text {
+    margin: 0 0 30px;
+    font-size: 18px;
+    color: #e3f5e8;
+  }
+
+  .btn {
+    display: inline-block;
+    margin: 6px;
+    padding: 14px 30px;
+    border-radius: 30px;
+    font-size: 16px;
+    font-weight: 700;
+    text-decoration: none;
+  }
+  .btn-main { background: #f5a623; color: #0b2e16; }
+  .btn-main:hover { background: #ffbc4d; }
+  .btn-ghost { border: 2px solid #fff; color: #fff; }
+  .btn-ghost:hover { background: #fff; color: #0b2e16; }
+
+  .steps {
+    max-width: 1000px;
+    margin: -50px auto 0;
+    padding: 0 20px 60px;
+    text-align: center;
+  }
+  .step {
+    display: inline-block;
+    vertical-align: top;
+    width: 30%;
+    min-width: 240px;
+    margin: 10px 1%;
+    padding: 30px 22px;
+    background: #fff;
+    border-radius: 16px;
+    box-shadow: 0 12px 30px rgba(0, 0, 0, 0.12);
+  }
+  .step .num {
+    width: 46px;
+    height: 46px;
+    margin: 0 auto 14px;
+    border-radius: 50%;
+    background: #1f6b35;
+    color: #fff;
+    font-size: 20px;
+    font-weight: 700;
+    line-height: 46px;
+  }
+  .step h3 { margin: 0 0 8px; }
+  .step p  { margin: 0; color: #4b6353; }
+
+  .footer {
+    padding: 20px;
+    text-align: center;
+    background: #0b2e16;
+    color: #9be3ad;
+    font-size: 14px;
+  }
+</style>
+</head>
+<body>
+
+<div class="nav">
+  <div class="logo">
+    <img src="WhatsApp Image 2026-11-21 at 1.23.12 PM.jpeg" alt="Food Bridge logo">Food Bridge
+  </div>
+  <ul>
+    <li><a href="index.html" class="active">Home</a></li>
+    <li><a href="about.html">About Us</a></li>
+    <li><a href="contact.html">Contact Me</a></li>
+  </ul>
+</div>
+
+<!-- HERO -->
+<div class="hero">
+  <div class="hero-card">
+    <p class="small">Share Food &bull; Spread Love</p>
+    <h1>Welcome to Food Bridge</h1>
+    <div class="line"></div>
+    <p class="text">Together we can share extra food with people who need it.</p>
+    <a href="donate.html" class="btn btn-main">Donate Food</a>
+    <a href="about.html" class="btn btn-ghost">Learn More</a>
+  </div>
+</div>
+
+<div class="steps">
+  <div class="step">
+    <div class="num">1</div>
+    <h3>Donate</h3>
+    <p>Tell us what extra food you have.</p>
+  </div>
+  <div class="step">
+    <div class="num">2</div>
+    <h3>Connect</h3>
+    <p>We link you with people in need nearby.</p>
+  </div>
+  <div class="step">
+    <div class="num">3</div>
+    <h3>Share</h3>
+    <p>The food reaches hungry families.</p>
+  </div>
+</div>
+
+<div class="footer">&copy; Food Bridge &bull; No One Should Go Hungry</div>
+
+</body>
+</html>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+

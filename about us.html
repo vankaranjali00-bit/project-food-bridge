@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Food Bridge - About Us</title>
+<style>
+  * { box-sizing: border-box; }
+
+  body {
+    margin: 0;
+    font-family: "Segoe UI", Arial, sans-serif;
+    background: #eef5ee;
+    color: #12301b;
+  }
+
+  /* ---------- NAVBAR ---------- */
+  .nav {
+    background: #0b2e16;
+    padding: 12px 40px;
+    overflow: hidden;
+  }
+  .nav .logo {
+    float: left;
+    color: #fff;
+    font-size: 24px;
+    font-weight: 700;
+    line-height: 48px;
+  }
+  .nav .logo img {
+    height: 48px;
+    vertical-align: middle;
+    margin-right: 10px;
+    background: #fff;
+    border-radius: 6px;
+    padding: 2px;
+  }
+  .nav ul { float: right; margin: 0; padding: 0; list-style: none; }
+  .nav li { display: inline-block; margin-left: 8px; }
+  .nav a {
+    display: block;
+    padding: 12px 20px;
+    color: #d6efdc;
+    text-decoration: none;
+    font-weight: 600;
+    border-radius: 30px;
+  }
+  .nav a:hover,
+  .nav a.active { background: #f5a623; color: #0b2e16; }
+
+  /* ---------- HERO ---------- */
+  .hero {
+    padding: 60px 20px 90px;
+    text-align: center;
+    background: #0b2e16;
+    background: linear-gradient(135deg, rgba(31,107,53,.88), rgba(7,32,15,.92)),
+                url("images/hero.jpg") center center no-repeat;
+    background-size: cover;
+  }
+  .hero-card {
+    max-width: 640px;
+    margin: 0 auto;
+    padding: 44px 40px;
+    border-radius: 18px;
+    background: rgba(255, 255, 255, 0.10);
+    border: 1px solid rgba(255, 255, 255, 0.25);
+    box-shadow: 0 20px 45px rgba(0, 0, 0, 0.35);
+    color: #fff;
+  }
+  .hero-card .small {
+    margin: 0;
+    font-size: 15px;
+    font-weight: 600;
+    letter-spacing: 3px;
+    text-transform: uppercase;
+    color: #9be3ad;
+  }
+  .hero-card h1 { margin: 14px 0 0; font-size: 46px; letter-spacing: -1px; }
+  .hero-card .line {
+    width: 74px;
+    height: 4px;
+    margin: 20px auto;
+    border-radius: 4px;
+    background: #f5a623;
+  }
+  .hero-card p.text { margin: 0; font-size: 18px; color: #e3f5e8; }
+
+  /* ---------- STORY ---------- */
+  .story {
+    max-width: 820px;
+    margin: -50px auto 0;
+    padding: 36px 40px;
+    background: #fff;
+    border-radius: 16px;
+    box-shadow: 0 12px 30px rgba(0, 0, 0, 0.12);
+    text-align: center;
+  }
+  .story h2 { margin: 0 0 12px; color: #1f6b35; }
+  .story p  { margin: 0; font-size: 17px; line-height: 1.7; color: #4b6353; }
+
+  /* ---------- MISSION / VISION / VALUES ---------- */
+  .cards {
+    max-width: 1000px;
+    margin: 30px auto 0;
+    padding: 0 20px 60px;
+    text-align: center;
+  }
+  .box {
+    display: inline-block;
+    vertical-align: top;
+    width: 30%;
+    min-width: 240px;
+    margin: 10px 1%;
+    padding: 30px 22px;
+    background: #fff;
+    border-radius: 16px;
+    border-top: 5px solid #f5a623;
+    box-shadow: 0 12px 30px rgba(0, 0, 0, 0.12);
+  }
+  .box h3 { margin: 0 0 8px; color: #1f6b35; }
+  .box p  { margin: 0; color: #4b6353; }
+
+  .footer {
+    padding: 20px;
+    text-align: center;
+    background: #0b2e16;
+    color: #9be3ad;
+    font-size: 14px;
+}
+
+.nav {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+    gap: 30px;
+
+}
+
+</style>
+</head>
+<body>
+
+<div class="nav">
+  <div class="logo">
+    <img src="WhatsApp Image 2026-11-21 at 1.23.12 PM.jpeg" alt="Food Bridge logo">Food Bridge
+  </div>
+  <ul>
+    <li><a href="index.html">Home</a></li>
+    <li><a href="about.html" class="active">About Us</a></li>
+    <li><a href="contact.html">Contact Me</a></li>
+  </ul>
+</div>
+
+<!-- HERO -->
+<div class="hero">
+  <div class="hero-card">
+    <p class="small">Share Food &bull; Spread Love</p>
+    <h1>About Food Bridge</h1>
+    <div class="line"></div>
+    <p class="text">A bridge between people who have extra food and people who need it.</p>
+  </div>
+</div>
+
+<!-- STORY -->
+<div class="story">
+  <h2>Our Story</h2>
+  <p>
+    Every day, good food goes to waste while many families go hungry.
+    Food Bridge was created to connect the two, so that extra food
+    reaches the people who need it instead of being thrown away.
+  </p>
+</div>
+
+<div class="cards">
+  <div class="box">
+    <h3>Our Mission</h3>
+    <p>Make it easy for anyone to donate extra food to those in need.</p>
+  </div>
+  <div class="box">
+    <h3>Our Vision</h3>
+    <p>A community where no one has to go to bed hungry.</p>
+  </div>
+  <div class="box">
+    <h3>Our Values</h3>
+    <p>Kindness, sharing and respect for every person.</p>
+  </div>
+</div>
+
+<div class="footer">&copy; Food Bridge &bull; No One Should Go Hungry</div>
+
+</body>
+</html>
